@@ -1,0 +1,14 @@
+{
+  "population": [
+    "adults with type 2 diabetes"
+  ],
+  "intervention": [
+    "metformin"
+  ],
+  "comparison": [
+    "sulfonylureas"
+  ],
+  "outcome": [
+    "cardiovascular events"
+  ]
+}
